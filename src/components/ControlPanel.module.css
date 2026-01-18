@@ -1,0 +1,5 @@
+.panel { display: grid; gap: 10px; }
+.row { display: grid; grid-template-columns: 1fr 1fr auto; align-items: center; gap: 10px; }
+.label { color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.slider { width: 100%; }
+.hint { color: var(--muted); font-size: 12px; }
